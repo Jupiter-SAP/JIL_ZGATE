@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "RGP Gate Entry an SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "{{zrgp_gate_entry-Display.flpTitle}}"
+  },
+  "ui5AppDetails": {
+    "appId": "zrgpentry"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_79F4AAEE0B235B07F0804B59C9F7FCDFA15606B4_TM",
+    "semanticObject": "zrgp_gate_entry",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_79F4AAEE0B235B07F0804B59C9F7FCDFA15606B4_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "{{zrgp_gate_entry-Display.flpTitle}}",
+        "subtitle": "{{zrgp_gate_entry-Display.flpSubtitle}}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Non Returnable Gate Pass"
+  },
+  "ui5AppDetails": {
+    "appId": "znrgp"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_DD3B1F1DFC80239C9F7FD541FC8E4864106CFF2B_TM",
+    "semanticObject": "ZNRGP",
+    "action": "Manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_DD3B1F1DFC80239C9F7FD541FC8E4864106CFF2B_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Non Returnable Gate Pass",
+        "subtitle": "ZNRGP"
+      }
+    }
+  ]
+}
